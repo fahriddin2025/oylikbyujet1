@@ -1,0 +1,59 @@
+<!DOCTYPE html>
+<html lang="uz">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Oylik Online Budjet</title>
+    <link rel="stylesheet" href="./style.css">
+</head>
+<body>
+
+    <div class="app">
+        <form id="budgetForm">
+            <h1>💰 Oylik Online Budjet</h1>
+
+            <div class="field">
+                <label>Kundalik daromad</label>
+                <input type="number" id="income" placeholder="Masalan: 150000">
+            </div>
+
+            <div class="field">
+                <label>Oziq-ovqat</label>
+                <input type="number" id="food" placeholder="Masalan: 50000">
+            </div>
+
+            <div class="field">
+                <label>Transport</label>
+                <input type="number" id="transport" placeholder="Masalan: 20000">
+            </div>
+
+            <div class="field">
+                <label>Kommunal to‘lovlar</label>
+                <input type="number" id="utilities" placeholder="Masalan: 30000">
+            </div>
+
+            <div class="field">
+                <label>Boshqa xarajatlar</label>
+                <input type="number" id="other" placeholder="Masalan: 10000">
+            </div>
+
+            <button type="submit">📊 Hisoblash</button>
+        </form>
+
+        <div class="result" id="result">
+            <h2>Natija</h2>
+            <p>Jami xarajat: <span id="totalExpense">0</span> so‘m</p>
+            <p>Qolgan mablag‘: <span id="balance">0</span> so‘m</p>
+            <br>
+            <button id="finishDay" class="finish-btn">
+                 Kunlik daromadni yakunlash
+            </button>
+            
+            <p id="finalMessage" class="final-message"></p>
+            
+        </div>
+    </div>
+
+    <script src="./main.js"></script>
+</body>
+</html>

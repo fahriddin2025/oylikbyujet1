@@ -1,0 +1,158 @@
+<!DOCTYPE html>
+<html lang="uz">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Reja Tanlash</title>
+    <style>
+        body {
+            font-family: 'Arial', sans-serif;
+            background-color: #f9f9f9;
+            margin: 0;
+            padding: 50px;
+            display: flex;
+            justify-content: center;
+        }
+
+        .pricing-container {
+            display: flex;
+            gap: 20px;
+            flex-wrap: wrap;
+        }
+
+        .card {
+            background-color: #fff;
+            border-radius: 12px;
+            box-shadow: 0 4px 12px rgba(0,0,0,0.1);
+            padding: 30px 20px;
+            width: 280px;
+            display: flex;
+            flex-direction: column;
+            align-items: center;
+            transition: transform 0.3s;
+        }
+
+        .card:hover {
+            transform: translateY(-10px);
+        }
+
+        .card h2 {
+            margin: 0 0 10px;
+            font-size: 24px;
+            color: #333;
+        }
+
+        .price {
+            font-size: 32px;
+            color: #007BFF;
+            margin-bottom: 20px;
+        }
+
+        .features {
+            list-style: none;
+            padding: 0;
+            width: 100%;
+            margin-bottom: 20px;
+        }
+
+        .features li {
+            margin-bottom: 10px;
+            padding-left: 25px;
+            position: relative;
+            color: #555;
+        }
+
+        .features li::before {
+            content: '✔';
+            position: absolute;
+            left: 0;
+            color: green;
+        }
+
+        .card button {
+            background-color: #007BFF;
+            color: #fff;
+            border: none;
+            padding: 12px 20px;
+            border-radius: 8px;
+            cursor: pointer;
+            font-size: 16px;
+            transition: background-color 0.3s;
+        }
+
+        .card button:hover {
+            background-color: #0056b3;
+        }
+
+        .popular {
+            position: absolute;
+            top: -10px;
+            right: -10px;
+            background-color: #ff5722;
+            color: white;
+            padding: 5px 10px;
+            border-radius: 12px;
+            font-size: 12px;
+        }
+
+        .card-wrapper {
+            position: relative;
+        }
+    </style>
+</head>
+<body>
+    <div class="pricing-container">
+        <!-- Start -->
+        <div class="card-wrapper">
+            <div class="card">
+                <h2>Start</h2>
+                <div class="price">99,000 /oy</div>
+                <ul class="features">
+                    <li>Cheksiz xarjat qoshish</li>
+                    <li>Kirim, chiqim, nazorati</li>
+                    <li>Oziq-ovqat mablag'li</li>
+                    <li>Komunal tolovlar</li>
+                    <li>24/7 qo‘llab-quvvatlash</li>
+                </ul>
+                <button>Rejani qo'yish</button>
+            </div>
+        </div>
+
+        <!-- Standard -->
+        <div class="card-wrapper">
+            <div class="card">
+                <div class="popular">Popular</div>
+                <h2>Standard</h2>
+                <div class="price">135,000 /oy</div>
+                <ul class="features">
+                    <li>Cheksiz xarajat qo‘shish</li>
+                    <li>Kengaytirilgan daromadlar</li>
+                    <li>Boshqa xarajatlar</li>
+                    <li>Xarajatlarni yuritib cheksiz ko'rish</li>
+                    <li> Qarzordlik moduli</li>
+                    <li>Boshqa xarajatlar</li>
+                    <li>24/7 qo‘llab-quvvatlash</li>
+                </ul>
+                <button>Rejani qo'yish</button>
+            </div>
+        </div>
+
+        <!-- Premium -->
+        <div class="card-wrapper">
+            <div class="card">
+                <h2>Premium</h2>
+                <div class="price">399,000 /oy</div>
+                <ul class="features">
+                    <li>kundalik daromadlar</li>
+                    <li>Oziq-ovqat</li>
+                    <li>transport</li>
+                    <li>Ko'munal to'lovlar</li>
+                    <li>24/7 qo‘llab-quvvatlash</li>
+                    <li>Bo'shqa xarajatlar</li>
+                </ul>
+                <button>Rejani qo'yish</button>
+            </div>
+        </div>
+    </div>
+</body>
+</html>
